@@ -197,7 +197,7 @@ changed since it was sealed; it does not prove that the archived copy is authent
 
 ## Team
 
-Tommaso (lead, product and interface), Andrea (Keenable and the comparison agent), Giorgio (CREEM payments
+Tommaso (pitch and verification of our work), Andrea (Keenable and the comparison agent), Giorgio (CREEM payments
 and seal), Nicola (integration, buyer agent, deploy).
 
 ## License
