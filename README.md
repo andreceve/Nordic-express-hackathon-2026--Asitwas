@@ -9,7 +9,7 @@ so that anyone can check later that the dossier was not changed.
 Built by Team Tagliatelle at the Nordic Express Ground Hack, Helsinki, 3 December 2026. Main track: **Keenable × CREEM**.
 
 > This is my copy of the team repository [TommyMaggi/tagliatelle-nordic](https://github.com/TommyMaggi/tagliatelle-nordic).
-> My part: the Keenable Time Machine retrieval and the comparison agent (`agent/`).
+> My part:  Keenable Time Machine retrieval, comparison agent (`agent/`) and website graphic and interface.
 
 | | |
 |---|---|
