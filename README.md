@@ -22,7 +22,7 @@ Built by Team Tagliatelle at the Nordic Express Ground Hack, Helsinki, 3 Decembe
 The live app runs with our keys, in CREEM **test mode**. No real money moves.
 
 1. Open the [live app](https://box-node-0adf20c0cfe4006a-3000.on.boat.dev) and click **Try the live demo**.
-2. Click **Notion pricing** (date 1 June 2024), then **Find saved copies**. The timeline shows every dated copy
+2. Search with **Notion pricing** (date 1 June 2024), then **Find saved copies**. The timeline shows every dated copy
    Keenable Time Machine holds; the 19 May 2024 copy is picked.
 3. Click **Compare with today**. In about 15 seconds you get the first changed clauses for free.
 4. Click **Unlock for $29**. On the CREEM checkout, pay with the test card `4111 1111 1111 1111`, any future date,
